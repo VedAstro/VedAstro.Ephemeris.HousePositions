@@ -1,0 +1,53 @@
+{
+  "method": "EphemerisHousePositions",
+  "scenarios": {
+    "place-mars": {
+      "question": "Which house contains Mars in this chart?",
+      "read": "The whole-number part is the house number. The decimal part is its fraction through that house.",
+      "show": [
+        "object",
+        "houseSystem",
+        "position"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 51.48,
+        "longitude": 0,
+        "houseSystem": "Placidus",
+        "objectName": "Mars"
+      }
+    },
+    "place-venus": {
+      "question": "Which house contains Venus in the same chart?",
+      "read": "Compare position with the Mars example while the chart stays the same.",
+      "show": [
+        "object",
+        "houseSystem",
+        "position"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 51.48,
+        "longitude": 0,
+        "houseSystem": "Placidus",
+        "objectName": "Venus"
+      }
+    },
+    "gauquelin-mars": {
+      "question": "Which Gauquelin sector contains Mars?",
+      "read": "Read position as a sector number and fraction.",
+      "show": [
+        "object",
+        "houseSystem",
+        "position"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 51.48,
+        "longitude": 0,
+        "houseSystem": "Gauquelin",
+        "objectName": "Mars"
+      }
+    }
+  }
+}
