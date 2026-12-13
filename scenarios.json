@@ -48,6 +48,38 @@
         "houseSystem": "Gauquelin",
         "objectName": "Mars"
       }
+    },
+    "place-the-moon": {
+      "question": "Where does the Moon fall in this chart?",
+      "read": "Use the integer part of position for the house number.",
+      "show": [
+        "object",
+        "houseSystem",
+        "position"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 51.48,
+        "longitude": 0,
+        "houseSystem": "Placidus",
+        "objectName": "Moon"
+      }
+    },
+    "mars-in-new-york": {
+      "question": "How does changing the observer to New York move Mars between houses?",
+      "read": "Keep the time fixed and compare its fractional house position.",
+      "show": [
+        "object",
+        "houseSystem",
+        "position"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "houseSystem": "Placidus",
+        "objectName": "Mars"
+      }
     }
   }
 }
