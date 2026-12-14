@@ -6,6 +6,16 @@ Find where a planet falls within a chart house or Gauquelin sector. Compare obje
 
 **[Try the API builder ↗](https://vedastro.org/Swiss-Ephemeris-Planetary-House-Positions-Gauquelin-Sectors-Free-API-Builder.html)** · [Pick a scenario](#-pick-a-scenario) · [Run an example](#-run-an-example) · [Read a result](#-read-a-result)
 
+## Where does a planet fall inside a house?
+
+A cusp marks a house boundary. A fractional house position describes where a particular body sits within the chosen division. The calculation can account for the body’s ecliptic latitude, so comparing longitude alone with a list of cusps can give a different placement. [Swiss Ephemeris planetary house and sector positions](https://www.astro.com/swisseph/swephprg.htm#house-position-of-a-planet-swe_house_pos).
+
+### Labelling a planet on a chart
+
+Supply the chart time, observer coordinates, house system and target. A position of 3.5 places the body halfway through house three under that convention. For a Gauquelin study, store the sector method with the result so that geometric and rise/set-based assignments can be reproduced.
+
+For a production integration, see [API pricing and key purchase options](https://vedastro.org/Developer-API-Pricing.html).
+
 ## 🚀 Run an example
 
 Clone this repo, then run either set of commands from its root. The examples use the official SDKs and work on the public free tier. Pick any scenario name from the list below.
